@@ -38,7 +38,7 @@ dependencies:
   cupertino_icons: ^2.0.0
   get_it: ^9.3.0
   go_router: ^17.5.0
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   intl: ^0.20.2
   path_provider: ^2.1.6
   sodium: ^4.0.0
